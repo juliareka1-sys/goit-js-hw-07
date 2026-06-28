@@ -33,10 +33,10 @@ function createMarkup(array){
     return `<li>
    <img src="${item.url}" alt="${item.alt}">
    </li>`
-  }).join(" ");
+  }).join("");
 };
 
-galleryTag.insertAdjacentElement("beforeend",createMarkup(images));
+galleryTag.insertAdjacentHTML("beforeend",createMarkup(images));
 
 
 
